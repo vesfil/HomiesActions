@@ -1,0 +1,14 @@
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\bin\Release\net6.0\Homies.Data.deps.json
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\bin\Release\net6.0\Homies.Data.runtimeconfig.json
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\bin\Release\net6.0\Homies.Data.dll
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\bin\Release\net6.0\Homies.Data.pdb
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\obj\Release\net6.0\Homies.Data.csproj.AssemblyReference.cache
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\obj\Release\net6.0\Homies.Data.GeneratedMSBuildEditorConfig.editorconfig
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\obj\Release\net6.0\Homies.Data.AssemblyInfoInputs.cache
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\obj\Release\net6.0\Homies.Data.AssemblyInfo.cs
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\obj\Release\net6.0\Homies.Data.csproj.CoreCompileInputs.cache
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\obj\Release\net6.0\Homies.Data.dll
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\obj\Release\net6.0\refint\Homies.Data.dll
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\obj\Release\net6.0\Homies.Data.pdb
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\obj\Release\net6.0\Homies.Data.genruntimeconfig.cache
+E:\Conteiners and cloud\Regular-Exam-Resources\Task-2\Homies.Data\obj\Release\net6.0\ref\Homies.Data.dll
