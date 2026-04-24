@@ -86,9 +86,9 @@ resource "azurerm_linux_web_app" "alwa" {
 }
 
 #очаква GitHub Actions workflow да deploy-не приложението, а вие нямате такъв.
-#resource "azurerm_app_service_source_control" "assc" {
-#  app_id                 = azurerm_linux_web_app.alwa.id
-#  repo_url               = var.github_repository_url
-#  branch                 = "main"
-#  use_manual_integration = false
-#}
+resource "azurerm_app_service_source_control" "assc" {
+  app_id                 = azurerm_linux_web_app.alwa.id
+  repo_url               = var.github_repository_url
+  branch                 = "main"
+  use_manual_integration = false
+}
